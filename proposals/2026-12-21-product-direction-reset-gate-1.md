@@ -12,7 +12,7 @@ Prepared 2026-12-21 · Applies to draft PR #3 (`claude/moneyway-lab-masterclass-
 - **Moneyway Lab™ is an initiative, not a department.** This proposal sets up no department, staff assignments, or reporting lines.
   Possible future lanes (AI education, automation training, AI literacy, software, Mission Control OS™ demonstrations,
   pilots, licensing, partnerships, digital courses) are **development lanes, not operations**. None of them is built here.
-- **The requested split** ("the full Moneyway Lab and a Moneyway Lab Podcast Operations") can mean two different things.
+- **The requested split** ("the full Moneyway Lab™ and a Moneyway Lab™ Podcast Operations") can mean two different things.
   This proposal does not pick one. See Decision **D2**.
 
 ## 1. Product architecture
@@ -83,7 +83,7 @@ Related items the search turned up but I did **not** use:
   only) is Decision **D5**.
 - Notion pages about Rob Cressy's "Unlimited Method." I did not read or use them. Per the directive, nothing from
   Rob Cressy's course language, exercises, templates, or branding will be used.
-- A Notion draft, "Moneyway Lab — Systems vs Prompts Teaching Brief." It looks related, but I did not read or rely on
+- A Notion draft, `Moneyway Lab — Systems vs Prompts Teaching Brief` (Notion page title as written) It looks related, but I did not read or rely on
   it. CJ can point to it if it should inform Gate 2.
 
 ### What to reuse (keep, adapt to be tool-agnostic)
@@ -258,7 +258,7 @@ does not mean the program is ready to sell or deliver.**
 | # | Decision | Options | Recommendation |
 |---|---|---|---|
 | **D1** | **Teach the two paths together in one cohort, or separately?** | (a) One cohort: method taught together, path breakouts each week; (b) separate podcast and entrepreneur cohorts; (c) self-paced with path tracks | **(a) for a pilot.** It fits "one method," keeps small pilot cohorts viable, and lets participants learn from the other path. Risk: one path feels secondary. Mitigation: equal example time, path-specific breakouts, and facilitators who can support both paths. Revisit after the pilot. |
-| **D2** | **What does "divide it" mean?** | (a) Two product tracks in one repo: Moneyway Lab core program + "Moneyway Lab Podcast Operations" as the podcast-path product; (b) Podcast Operations is the **internal** operating system for The CJ Moneyway Show™, separate from the educational product; (c) a separate repository | Needs CJ's answer. If (b), internal show operations and real guest data must stay out of course materials. |
+| **D2** | **What does "divide it" mean?** | (a) Two product tracks in one repo: Moneyway Lab™ core program + "Moneyway Lab™ Podcast Operations" as the podcast-path product; (b) Podcast Operations is the **internal** operating system for The CJ Moneyway Show™, separate from the educational product; (c) a separate repository | Needs CJ's answer. If (b), internal show operations and real guest data must stay out of course materials. |
 | D3 | Working title for the program (AI Operator 101 retires) | CJ to name | Use "Moneyway Lab™ Core Program (working title)" until decided |
 | D4 | Supply the original eight-week podcast curriculum, if it exists | Upload to `inbox/` or point to its location | Needed before Gate 2 to keep its methodology |
 | D5 | May CJ's own podcast practices (seen in Drive) inform the podcast path, using fictional data only? | Yes / No / Only after CJ walks through them | Only after CJ walks through them; never use real guest data |
