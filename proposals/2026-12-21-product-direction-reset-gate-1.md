@@ -283,6 +283,7 @@ stay open. They aren't resolved by this proposal.
 **Not started.** It will be built after CJ approves this scope and answers D11–D13. It is separate from the course, and nothing from it is sold or published.
 
 The same method applies, with CJ's real show as the subject:
+
 | Piece | What it documents | Source |
 |---|---|---|
 | Show vision and outcome | Show purpose, audience, cadence, and what "working" means | CJ supplies it (not invented) |
