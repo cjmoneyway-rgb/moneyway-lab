@@ -1,7 +1,11 @@
 # AI Operator 101: Four Moves to Make AI Work for You
 **Moneyway Lab™ masterclass · CJ Moneyway Media™**
 
-**Status: complete draft for executive review. Not approved for sale, publication, or scheduling.**
+> **ARCHIVED 2026-12-22 (Gate 1 decision).** Superseded as the core product by `program/` (Build It Brick by Brick™ —
+> The Business Systems Masterclass). Kept intact as reference for a possible future Moneyway Lab™ technology module,
+> which is not being developed in Gate 2. Copies of the SOP and goal-prompt templates as they stood are in `templates/` here.
+
+**Status (historical): complete draft for executive review. Not approved for sale, publication, or scheduling.**
 
 Most people open an AI app, type a question, get something generic, and start over tomorrow.
 This module teaches four moves that turn AI into a teammate that knows your business, plans before it acts,
@@ -25,8 +29,8 @@ Every lesson has the same parts: learning objective → explanation → worked e
 | [facilitator-guide.md](facilitator-guide.md) | Instructors | 90-minute live workshop plan |
 | [qa-report.md](qa-report.md) | CJ / reviewers | What was reviewed, changed, tested, and left open |
 | [decision-register.md](decision-register.md) | CJ | Every item that needs executive approval |
-| [`../../templates/`](../../templates/) | Students | CLAUDE.md starter, SOP worksheet, goal prompt |
-| [`../sources/claude-code-four-moves.md`](../sources/claude-code-four-moves.md) | Reviewers | Outside-source attribution |
+| [`templates/`](templates/) | Students | CLAUDE.md starter, SOP worksheet, goal prompt |
+| [`../../sources/claude-code-four-moves.md`](../../sources/claude-code-four-moves.md) | Reviewers | Outside-source attribution |
 
 ## Examples and data
 All worked examples use a **fictional** business, *Brick & Bloom Candle Co.* No real customer data is used.

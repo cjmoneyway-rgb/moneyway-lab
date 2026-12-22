@@ -1,6 +1,6 @@
 # Source notes: Claude Code tutorial (screen photos, Nov 2026)
 
-**Used for:** `masterclass/ai-operator-101/`
+**Used for:** `masterclass/archive/ai-operator-101/` (archived). Concepts carried into `program/`: repeat work vs. new work (SOP vs end goal), AI / TOOL / HUMAN step labels, facts in one place, and the Brick & Bloom branching-inquiry example (Weeks 3–4, both rebuilt in original wording). The four-part goal prompt is a Moneyway Lab™ original.
 **Platform facts:** CLAUDE.md, memory, and permission-mode details come from the Claude Code documentation
 (code.claude.com/docs: memory, permission-modes, common-workflows; read 2026-11-22), not from the video.
 **What CJ supplied:** 16 phone photos of a YouTube tutorial on Claude Code played on a TV

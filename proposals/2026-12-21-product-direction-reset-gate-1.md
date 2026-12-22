@@ -1,6 +1,11 @@
 # Moneyway Lab™ Product Direction Reset: Gate 1 Architecture Proposal
 
-**Status: PROPOSAL FOR CJ'S REVIEW.** Nothing in the curriculum has been rewritten yet. Gate 2 waits until CJ approves this architecture.
+> **APPROVED with refinements: Gate 1 Executive Decision, 2026-12-22.** Gate 2 materials are in `program/`, and decisions are recorded in
+> `program/decision-register.md`. Refinement to D2: "Moneyway Lab™ Podcast Operations" is the educational Path A; the internal operating
+> system of The CJ Moneyway Show™ stays separate under CJ Moneyway Media™ and Mission Control OS™ (§7 below is out of scope for this repository's curriculum).
+> This proposal is preserved as written below.
+
+**Status (historical): PROPOSAL FOR CJ'S REVIEW.** Nothing in the curriculum has been rewritten yet. Gate 2 waits until CJ approves this architecture.
 Not approved for sale, publication, pricing, scheduling, or enrollment. PR #3 stays in draft.
 
 Prepared 2026-12-21 · Applies to draft PR #3 (`claude/moneyway-lab-masterclass-system-px5jjz`) · `video/` not touched.

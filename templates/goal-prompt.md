@@ -1,20 +1,21 @@
-# Four-part goal prompt (Moneyway Lab™ AI Operator 101, Move #4)
+# Four-part brief for AI drafting (Moneyway Lab™ original framework)
 
-Moneyway Lab™'s original framework. Copy, fill in every bracket, and paste into your AI tool.
+Use this in Week 7 when an AI tool assists a step that already works. It works with any AI tool, and also as a brief for a human helper.
 
 ```
 GOAL:            [What are we making, for whom, and why?]
-CONTEXT:         [Files or info to read first, e.g. tone-of-voice.md, facts.md]
+CONTEXT:         [What to read first: pasted official facts, outline, public info only]
 LIMITS:          [Length, format, musts, and at least one "never"]
-DONE LOOKS LIKE: [File name/location or format, required parts, how we'll check it]
-
-Plan first and ask me questions before you build.
+DONE LOOKS LIKE: [The parts it must have, so a person can check it yes/no]
 ```
 
-## Quick check before you send
-- [ ] GOAL names an audience **and** a purpose
-- [ ] CONTEXT points to at least one file instead of retyping it
-- [ ] LIMITS includes "facts only from facts.md; if missing, ask"
-- [ ] DONE LOOKS LIKE can be checked with a yes/no by someone else
-- [ ] Nothing private (customer data, passwords, card numbers) is in the prompt
-- [ ] Anything that sends, spends, or publishes stays with a human
+## Before you send it
+- [ ] GOAL names an audience **and** a purpose.
+- [ ] CONTEXT uses only official facts (from your Source-of-Truth Sheet) or public information.
+- [ ] Nothing from your "never goes in" list is included: contact details, payment information, passwords, private agreements.
+- [ ] LIMITS includes "use only the facts provided; if something is missing, say so."
+- [ ] DONE LOOKS LIKE can be checked with a yes/no by someone else.
+
+## After you get the result
+- [ ] It's a **draft**. Check every fact, number, name, and claim against the official source.
+- [ ] Anything that sends, spends, publishes, or commits stays with a person (HUMAN ✅).

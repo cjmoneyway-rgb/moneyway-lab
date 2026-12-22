@@ -16,16 +16,17 @@ Values marked `TODO (CJ)` need executive confirmation. Nothing here is approved 
 | Education brand | Moneyway Lab™ | all materials |
 | Podcast | The CJ Moneyway Show™ | story.md, offer.md |
 | Book | *Both Eyes Open and Both Eyes Shut* | story.md, offer.md |
-| Masterclass module 1 | AI Operator 101: Four Moves to Make AI Work for You | masterclass/ai-operator-101/ |
+| Core program (provisional, CEO approval pending) | Build It Brick by Brick™ — The Business Systems Masterclass · "Eight Weeks. Eight Bricks. One Working System." | program/ |
+| Archived module | AI Operator 101: Four Moves to Make AI Work for You (archived 2026-12-22) | masterclass/archive/ai-operator-101/ |
 
 ## Prices
-Not set. The $27 in Lesson 2 is an illustration only.
+Not set. (The $27 in the archived AI Operator 101 Lesson 2 is an illustration only.)
 
 | Product | Price | Used in |
 |---|---|---|
 | Book | TODO (CJ) | |
-| AI Operator 101 workbook | TODO (CJ) | |
-| AI Operator 101 live workshop | TODO (CJ) | |
+| Business Systems Masterclass (8-week core) | TODO (CJ). Not authorized in Gate 2 | |
+| Optional 4-week support | TODO (CJ). Not authorized in Gate 2 | |
 
 ## Links
 | What | URL | Used in |
@@ -38,4 +39,4 @@ Not set. The $27 in Lesson 2 is an illustration only.
 ## Dates
 | Event | Date | Used in |
 |---|---|---|
-| First AI Operator 101 workshop | TODO (CJ), not scheduled | |
+| First pilot cohort | TODO (CJ), not scheduled | |

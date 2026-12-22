@@ -16,9 +16,10 @@ It is guidance, not enforcement. Keep it short (under ~200 lines). It points to 
 | `brand/` | Who we are and how we sound. Read before creating anything public. |
 | `brand/facts.md` | **Single source of truth** for prices, links, titles, dates. |
 | `products/` | One folder per product line: book, podcast, music, workbooks, workshops. |
-| `masterclass/` | Moneyway Lab™ teaching modules (lessons, workbook, facilitator guide). Drafts until CJ approves. |
+| `program/` | Build It Brick by Brick™ — The Business Systems Masterclass (working title). Drafts until CJ approves. Platform-independent: no Claude Code or app-specific teaching in the core. |
+| `masterclass/` | Source notes; `masterclass/archive/` holds the archived AI Operator 101 draft. |
 | `masterclass/sources/` | Notes on outside material a module was built from, with credit. |
-| `templates/` | Reusable blanks: CLAUDE.md starter, goal prompt, SOP. |
+| `templates/` | Reusable blanks: SOP, workflow map, four-part brief. |
 | `scripts/` | Doc validation and workbook PDF build. |
 | `video/` | Moneyway Video Lab (Remotion). Has its own README. |
 
@@ -39,8 +40,8 @@ Nothing is routed automatically. When asked:
 | Book chapters or excerpts | `products/book/` |
 | Podcast episode notes or transcripts | `products/podcast/` |
 | Song lyrics, prompts, or AI music assets | `products/music/` |
-| Exercises or worksheets | `products/workbooks/` or the module's `workbook.md` |
-| Workshop agendas or run sheets | `products/workshops/` or the module's `facilitator-guide.md` |
+| Exercises or worksheets | `program/worksheets/` or `products/workbooks/` |
+| Workshop agendas or run sheets | `program/lesson-plans/` or `products/workshops/` |
 | Not sure | Ask the user, with your best guess as the first option. |
 
 ## Always read
@@ -62,5 +63,6 @@ Nothing is routed automatically. When asked:
 - Facts live in one place (`brand/facts.md`). Reference them; don't copy them around.
 - AI output is a draft until CJ reviews it.
 - Do not publish, launch, set prices, announce dates, contact customers, or deploy anything without explicit CJ approval.
-- Open approvals are tracked in `masterclass/ai-operator-101/decision-register.md`.
+- Open approvals are tracked in `program/decision-register.md`.
+- Student-facing curriculum never contains internal enterprise operations (e.g., The CJ Moneyway Show™'s real guest data, agreements, or records). Examples stay fictional or de-identified.
 - Run `python3 scripts/check_docs.py` after editing docs.

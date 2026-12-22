@@ -1,6 +1,6 @@
 # Moneyway Lab™
 
-Official Moneyway Lab™ platform for practical AI education, workshops, courses, prompt resources, enterprise implementation, and innovation research.
+Moneyway Lab™ is a CJ Moneyway Media™ initiative (not a department). Its first product in development is **Build It Brick by Brick™ — The Business Systems Masterclass** (working title): an eight-week program that teaches people to build, run, and improve basic operating systems for a podcast or a business.
 
 A CJ Moneyway Media™ brand, alongside The CJ Moneyway Show™, the book *Both Eyes Open and Both Eyes Shut*, and CJ Moneyway AI music.
 
@@ -11,10 +11,12 @@ A CJ Moneyway Media™ brand, alongside The CJ Moneyway Show™, the book *Both 
 | [`CLAUDE.md`](CLAUDE.md) | Project instructions and inbox routing rules. Claude Code loads it when a session starts in this repo. |
 | [`inbox/`](inbox/) | Drop anything here, then ask Claude to "Process the inbox." (Manual: nothing runs automatically.) |
 | [`brand/`](brand/) | Brand, voice, audience, offer, story, and `facts.md` (single source of truth) |
-| [`masterclass/`](masterclass/) | Teaching modules. First up: [AI Operator 101](masterclass/ai-operator-101/) |
+| [`program/`](program/) | **Build It Brick by Brick™ — The Business Systems Masterclass** (Gate 2 draft): lesson plans, worksheets, workbook, facilitator guide, example systems |
+| [`proposals/`](proposals/) | Gate proposals for CEO review |
+| [`masterclass/`](masterclass/) | Source notes, and the [archived AI Operator 101 draft](masterclass/archive/ai-operator-101/) |
 | [`products/`](products/) | Book, podcast, music, workbooks, workshops |
-| [`templates/`](templates/) | CLAUDE.md starter, goal prompt, SOP |
-| [`scripts/`](scripts/) | `check_docs.py` (link, timing, and brand checks) · `build_workbook_pdf.sh` |
+| [`templates/`](templates/) | SOP, workflow map, four-part brief (platform-independent) |
+| [`scripts/`](scripts/) | `check_docs.py` (curriculum, link, and brand checks) · `build_workbook_pdf.sh` (draft PDFs). See [`program/build-and-validation.md`](program/build-and-validation.md) |
 | [`video/`](video/) | Moneyway Video Lab |
 
 ## Working in this repo
@@ -23,7 +25,7 @@ A CJ Moneyway Media™ brand, alongside The CJ Moneyway Show™, the book *Both 
 2. Add raw material to `inbox/` and ask Claude to process it, or ask for a specific change.
 3. For anything bigger than a quick edit, use Plan mode and approve the plan before changes are made.
 4. After editing docs, run `python3 scripts/check_docs.py`.
-5. Everything is a draft until CJ approves it. See the [decision register](masterclass/ai-operator-101/decision-register.md).
+5. Everything is a draft until CJ approves it. See the [decision register](program/decision-register.md).
 
 ## Moneyway Video Lab
 

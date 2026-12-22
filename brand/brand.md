@@ -4,7 +4,7 @@ Read before designing anything: slides, flyers, workbook covers, thumbnails, soc
 
 > **Approval status matters.** Items marked **APPROVED** come from CJ's executive directive (2026-11-22).
 > Items marked **DRAFT** came from the Moneyway Video Lab prototype or earlier drafts. They are working
-> defaults, not approved enterprise standards. See `masterclass/ai-operator-101/decision-register.md`.
+> defaults, not approved enterprise standards. See `program/decision-register.md` (and the archived `masterclass/archive/ai-operator-101/decision-register.md`).
 
 ## Protected names and marks (APPROVED)
 Always use the mark exactly as written.

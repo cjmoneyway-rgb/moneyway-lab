@@ -12,7 +12,8 @@ Premium      →  Live workshops (built from the book + masterclass modules)
 ## Current builds
 | Product | Source material | Status |
 |---|---|---|
-| AI Operator 101 masterclass | `masterclass/ai-operator-101/` | Complete draft, awaiting executive review |
+| Build It Brick by Brick™ — The Business Systems Masterclass (working title) | `program/` | Gate 2 draft, awaiting executive review |
+| AI Operator 101 | `masterclass/archive/ai-operator-101/` | Archived; possible future technology module (not in development) |
 | Book companion workbook | `products/book/` | Needs chapter outline from CJ |
 | Book workshop | `products/workshops/` | Not started |
 
