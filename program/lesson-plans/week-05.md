@@ -21,7 +21,7 @@ Teaching points:
 - **Contact information is Sensitive.** Use fictional or initials-only rows in class.
 
 ## Podcast path (Path A)
-*Corner Table Talk* tracks guests through **suggested → invited → booked → recorded → released → thanked → stay in touch**, and keeps a
+*Shopfront Stories* tracks guests through **suggested → invited → booked → recorded → released → thanked → stay in touch**, and keeps a
 small listener section (people who write in). Follow-up rules:
 - Invitation unanswered after 5 days → one friendly reminder, then mark "not now."
 - The day before release → send the guest a heads-up with the release date.
@@ -35,7 +35,7 @@ information, or agreements are used.)
 promised something to.
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom* tracks **inquiry → quoted → deposit paid → in production → delivered → followed up → repeat or referral**, plus a section
+*Quiet Ember* tracks **inquiry → quoted → deposit paid → in production → delivered → followed up → repeat or referral**, plus a section
 for referral partners (event planners, venues). Follow-up rules:
 - Quote unanswered after 3 days → one check-in.
 - One week after delivery → thank-you and a review request.

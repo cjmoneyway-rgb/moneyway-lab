@@ -16,7 +16,7 @@ factual, and legal items there (A1–A10, B1–B8, C1–C7) still apply.
 | G6 | The CEO's practices may inform the method in sanitized, generalized form only | DECIDED |
 | G7 | Keep the eight bricks, with the Week 1 offer statement, Week 3 scorecard, and Week 4 technology inventory | DECIDED |
 | G8 | Reuse the listed AI Operator 101 frameworks; archive Claude Code material without deleting it; no technology module in Gate 2 | DECIDED |
-| G9 | Fictional examples: Corner Table Talk and Brick & Bloom Candle Co., clearly labeled fictional | DECIDED |
+| G9 | Fictional examples, clearly labeled fictional (originally Corner Table Talk and Brick & Bloom Candle Co.; renamed under G19) | DECIDED |
 | G10 | Provisional 4-week support framework, separate, with no pricing, staffing, capacity, or contracts | DECIDED |
 | G11 | Develop on PR #3's branch; non-destructive integration; PR stays draft | DECIDED |
 
@@ -30,6 +30,7 @@ factual, and legal items there (A1–A10, B1–B8, C1–C7) still apply.
 | G16 | Optional support kept as a potential extension, not a guaranteed benefit; pricing, staffing, commitments need CFO and CEO approval | DECIDED |
 | G17 | Sonny, Marblism, filmmaking, AI-employee, and internal brand-governance material stays outside PR #3; `claude/happy-cannon-3glzgd` preserved unchanged until a routing proposal is approved | DECIDED |
 | G18 | A project-specific AI-likeness exception doesn't repeal the authenticity lock; any exception goes to AI Governance, Security & Adoption and the CEO for scope approval | DECIDED |
+| G19 | Example names changed after the preliminary name check: **Shopfront Stories** (Path A) and **Quiet Ember Candle Co.** (Path B), chosen by the CEO 2026-12-22. Still fictional; not legal clearance | DECIDED |
 
 ## Open for Gate 3 review
 | # | Decision | Current state | Status |
@@ -41,7 +42,7 @@ factual, and legal items there (A1–A10, B1–B8, C1–C7) still apply.
 | R5 | Internal dry run: approve participants, roles, and format | Plan ready: [`gate-3/dry-run-plan.md`](gate-3/dry-run-plan.md) | OPEN |
 | R6 | Appoint the independent curriculum reviewer | Brief ready: [`gate-3/independent-curriculum-review.md`](gate-3/independent-curriculum-review.md) | OPEN |
 | R7 | Support period: evaluation after dry run | Evaluation criteria defined in the support framework | OPEN |
-| R8 | Replacement names for the fictional examples | Conflicts found; candidates proposed: [`gate-3/name-conflict-check.md`](gate-3/name-conflict-check.md) | OPEN |
+| R8 | Trademark-database search for the new example names before external distribution | CEO chose the names (G19); only a preliminary web search done | OPEN |
 | R9 | Assistive-technology testing and PDF/UA validation | Structural tests pass; no user testing | OPEN |
 | R10 | Sonny/Marblism repository routing | Routing proposal delivered separately (not committed to PR #3, per G17) | OPEN |
 | R11 | Merge PR #3 | Requires explicit CEO authorization | OPEN |

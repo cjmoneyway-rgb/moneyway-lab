@@ -22,7 +22,7 @@ Teaching points:
 - **Start the scorecard.** Pick two numbers this workflow affects. Week 8 compares against them.
 
 ## Podcast path (Path A)
-*Corner Table Talk* maps **guest intake → interview preparation → recording → release → follow-up**:
+*Shopfront Stories* maps **guest intake → interview preparation → recording → release → follow-up**:
 1. Guest suggestion arrives (form or message). *Trigger.* TOOL
 2. Decision: does the guest fit the show (local business owner, open at least 2 years)? HUMAN ✅
 3. Host sends the invitation and recording options. HUMAN ✅
@@ -36,7 +36,7 @@ Teaching points:
 Scorecard numbers: days from recording to release; guests thanked within 7 days.
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom* maps **inquiry → qualification → offer → delivery → follow-up**:
+*Quiet Ember* maps **inquiry → qualification → offer → delivery → follow-up**:
 1. Inquiry arrives through the form. *Trigger.* TOOL
 2. Decision: event date at least 3 weeks away and 20+ candles? HUMAN ✅ If not, send the "standard gift sets" reply.
 3. Owner writes and sends a quote using the price sheet. HUMAN ✅

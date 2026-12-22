@@ -17,7 +17,7 @@ By the end of Week 8, each participant has:
 ## 2. Program at a glance
 | Week | Brick | Path A demonstration | Path B demonstration |
 |---|---|---|---|
-| 1 | Vision & Outcome Card | Corner Table Talk show concept | Brick & Bloom offer statement |
+| 1 | Vision & Outcome Card | Shopfront Stories show concept | Quiet Ember offer statement |
 | 2 | Responsibility Map | Per-episode tasks; unowned social posts | Per-order tasks; unowned follow-up |
 | 3 | Core Workflow Map + Scorecard | Guest intake → follow-up | Inquiry → follow-up |
 | 4 | Source-of-Truth Sheet + Tool List | Episode tracker, show-facts note | Price sheet, order list, decision log |

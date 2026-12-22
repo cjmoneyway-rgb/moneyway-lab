@@ -20,12 +20,12 @@ Teaching points:
 - **Change one thing.** The Next-Step Plan names one change, an owner, a date, and how you'll know it worked.
 
 ## Podcast path (Path A)
-*Corner Table Talk* runs one full episode cycle. Scorecard: days from recording to release went from 16 (Week 3) to 11. Guests thanked within
+*Shopfront Stories* runs one full episode cycle. Scorecard: days from recording to release went from 16 (Week 3) to 11. Guests thanked within
 7 days: 2 of 2. Bottleneck: editing waits on the volunteer's weekend availability (9 days). Next step: record two episodes back to back each
 month so editing can be batched. Owner: host. Date: next recording session. *Fictional numbers.*
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom* runs inquiry → follow-up on current orders. Scorecard: inquiries answered within 2 business days went from 3 of 6 to 7 of 8.
+*Quiet Ember* runs inquiry → follow-up on current orders. Scorecard: inquiries answered within 2 business days went from 3 of 6 to 7 of 8.
 Orders on time: 4 of 4. Bottleneck: quotes wait while the owner works out custom-label costs. Next step: add a pre-priced label option to the
 price sheet. Owner: owner. Date: before the next quote. *Fictional numbers.*
 
@@ -59,7 +59,7 @@ Judging the results, deciding what to change, and every spending, hiring, partne
 |---:|---|---|
 | 10 | Review & accountability | AI Assist Card results: did the assist help? Final scorecard entries |
 | 20 | Core methodology | Plan → build → review → test; spotting bottlenecks; reading the scorecard honestly; one change at a time; the rubric |
-| 15 | Industry demonstrations | Path A: Corner Table Talk's test report (7). Path B: Brick & Bloom's test report (8) |
+| 15 | Industry demonstrations | Path A: Shopfront Stories's test report (7). Path B: Quiet Ember's test report (8) |
 | 25 | System-building exercise | Finish the report and plan (10); 3-minute presentations in path groups with feedback (15) |
 | 5 | Completion check & next assignment | Final completion check; rubric self-score; how to keep the system running after the program |
 

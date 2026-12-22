@@ -53,7 +53,7 @@ How each brick feeds the finished system: [workbook.md, "Your operating system a
 |---|---|---|
 | Who | Beginning and intermediate podcasters | Beginning entrepreneurs |
 | The system runs | Plan → produce → release → distribute → learn from the show | Offer → relationships → work → content → follow-up → measurement |
-| Fictional teaching example | **Corner Table Talk** ([full example system](examples/podcast-operations-example.md)) | **Brick & Bloom Candle Co.** ([full example system](examples/entrepreneur-operations-example.md)) |
+| Fictional teaching example | **Shopfront Stories** ([full example system](examples/podcast-operations-example.md)) | **Quiet Ember Candle Co.** ([full example system](examples/entrepreneur-operations-example.md)) |
 
 - Both paths learn the same method in the same session, then split for path-specific demonstrations and breakouts.
 - Path B gets its own instruction (offer, qualification, delivery, customer follow-up). It is not podcast material with business labels.
@@ -115,7 +115,7 @@ Reused frameworks, now made platform-independent:
 | Paper-based alternatives | Every worksheet |
 | Validation and PDF build scripts | `../scripts/`, generalized |
 
-The Brick & Bloom Candle Co. example is also carried over. Its source attribution stays in
+The candle-business example is also carried over (renamed after the Gate 3 name check). Its source attribution stays in
 [`../masterclass/sources/claude-code-four-moves.md`](../masterclass/sources/claude-code-four-moves.md).
 
 ## 8. Optional support period
@@ -129,6 +129,6 @@ repository, Google Drive, Notion). This program does not claim to reproduce or m
 using the "Original-curriculum reconciliation" note at the end of each lesson plan, and record changes in the decision register.
 
 ## 10. Fictional examples
-**Corner Table Talk** and **Brick & Bloom Candle Co.** are **fictional** teaching businesses. They are not Moneyway enterprise
-properties, and any resemblance to real businesses is unintended. A preliminary name-conflict check (not legal clearance) found conflicts for both names; replacements are proposed in [`gate-3/name-conflict-check.md`](gate-3/name-conflict-check.md). All names, numbers, and people
-in examples are invented.
+**Shopfront Stories** and **Quiet Ember Candle Co.** are **fictional** teaching businesses. They are not Moneyway enterprise
+properties, and any resemblance to real businesses is unintended. All names, numbers, and people are invented. Name check:
+[`gate-3/name-conflict-check.md`](gate-3/name-conflict-check.md).

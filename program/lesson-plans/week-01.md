@@ -17,7 +17,7 @@ Teaching point: **repeat work vs. new work.** A vision is new work: you describe
 (workflows) come in Week 3, once the destination is clear.
 
 ## Podcast path (Path A)
-*Corner Table Talk* (fictional) writes its card:
+*Shopfront Stories* (fictional) writes its card:
 - **Vision:** a biweekly interview show where neighborhood business owners tell how they keep their doors open.
 - **Who it serves:** local listeners who want to support small shops, and new owners looking for practical lessons.
 - **Show concept:** one guest, 30–40 minutes, three fixed segments (the start, the hard year, the advice).
@@ -27,7 +27,7 @@ Teaching point: **repeat work vs. new work.** A vision is new work: you describe
 Demonstration focus: a show concept has a format, a cadence, and a listener, not just a topic.
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom Candle Co.* (fictional) writes its card, including an **offer statement**:
+*Quiet Ember Candle Co.* (fictional) writes its card, including an **offer statement**:
 - **Vision:** hand-poured candles for local events and gift shops.
 - **Offer statement:** *Who buys:* event planners and couples planning events of 20–150 guests. *Their problem:* they want custom
   favors without managing a craft project. *What they get:* custom-scented, custom-labeled candles delivered a week before the event.
@@ -64,7 +64,7 @@ It doesn't choose any of these.
 |---:|---|---|
 | 10 | Welcome & orientation | Introductions; how the eight bricks fit together; privacy rule (no real customer, guest, or financial data in class); paper is fine |
 | 20 | Core methodology | The method line from VISION to IMPROVEMENT; vision vs. outcome; checkable outcomes; the food truck example; repeat work vs. new work |
-| 15 | Industry demonstrations | Path A: build the Corner Table Talk card live (7). Path B: build the Brick & Bloom card and offer statement live (8) |
+| 15 | Industry demonstrations | Path A: build the Shopfront Stories card live (7). Path B: build the Quiet Ember card and offer statement live (8) |
 | 25 | System-building exercise | Path breakouts: draft the card (15), peer read-back and revise (10) |
 | 5 | Completion check & next assignment | Check against the worksheet; assign: finish the card and bring it to Week 2 |
 

@@ -25,7 +25,7 @@ Teaching points (see [`../ai-governance.md`](../ai-governance.md)):
 - **No AI access is fine.** The card can be completed on paper, and the habit applies to any tool.
 
 ## Podcast path (Path A)
-*Corner Table Talk* adds AI to two existing steps:
+*Shopfront Stories* adds AI to two existing steps:
 - **Interview prep (draft):** AI drafts 10 questions from the guest's *public* bio and the show's three segments. The host cuts, rewrites,
   and checks every fact and name. Risk: medium.
 - **Show notes (organize):** AI organizes the host's outline into show notes in the house format. The host checks spellings, links, and
@@ -33,7 +33,7 @@ Teaching points (see [`../ai-governance.md`](../ai-governance.md)):
 Never goes in: guest contact details, unreleased audio shared in confidence, agreements.
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom* adds AI to two existing steps:
+*Quiet Ember* adds AI to two existing steps:
 - **Quote reply (draft):** AI drafts a friendly reply from the inquiry details and the *pasted price sheet*. The owner checks every number
   against the official price sheet and sends it personally. Risk: high (money), so AI drafts the wording only and a person owns every number.
 - **Supplier comparison (compare):** AI compares two wick suppliers against stated criteria (price per unit, lead time, minimum order).

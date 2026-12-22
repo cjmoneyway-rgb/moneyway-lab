@@ -20,7 +20,12 @@
 
 Each candidate needs its own trademark-database search before adoption.
 
-## Recommendation
+## CEO decision (2026-12-22)
+**Shopfront Stories** replaces Corner Table Talk, and **Quiet Ember Candle Co.** replaces Brick & Bloom Candle Co. Both remain labeled fictional.
+The rename was applied to every program file and both PDFs. The archived AI Operator 101 module keeps its original text as a historical record
+and isn't distributed. A trademark-database search on the new names is still recommended before any external distribution.
+
+## Original recommendation
 Keep both examples labeled **fictional** (they are). **Replace both names before any external distribution**, including the Gate 4 pilot.
 The names haven't been changed yet: a rename touches 30+ files and both PDFs, so it should happen once, after the CEO picks the replacements.
 Tracked as D-11 and D-12 in the [defect register](defect-and-remediation-register.md).

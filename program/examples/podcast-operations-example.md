@@ -1,9 +1,9 @@
 # Example System — Path A: Podcast Operations
-## *Corner Table Talk* (FICTIONAL)
+## *Shopfront Stories* (FICTIONAL)
 
 **Build It Brick by Brick™ — The Business Systems Masterclass · Completed example system · DRAFT**
 
-> **Fictional teaching example.** *Corner Table Talk*, its host, editor, guests, and numbers are invented for instruction. It is not a
+> **Fictional teaching example.** *Shopfront Stories*, its host, editor, guests, and numbers are invented for instruction. It is not a
 > Moneyway enterprise property and not The CJ Moneyway Show™. No real guest, contact, agreement, or internal record is used.
 > Where the method reflects real podcast practice, it is generalized and de-identified.
 
@@ -78,7 +78,7 @@ Unowned tasks: share on social; answer listener messages. Both are now assigned 
 
 | Field | Answer |
 |---|---|
-| **Naming rule** | `CTT-E012-lastname-final.mp3` (show · episode number · guest · version) |
+| **Naming rule** | `SS-E012-lastname-final.mp3` (show · episode number · guest · version) |
 
 | **Tool** | **What it's for** | **Already have?** | **Decision needed?** |
 |---|---|---|---|
@@ -109,7 +109,7 @@ Unowned tasks: share on social; answer listener messages. Both are now assigned 
 
 | Field | Answer |
 |---|---|
-| **Message template** | "Hi [first name], your episode of Corner Table Talk goes live tomorrow, [day]. Thank you again for sharing [one specific thing]. I'll send the link and a couple of quotes you can share." (HUMAN ✅ before sending) |
+| **Message template** | "Hi [first name], your episode of Shopfront Stories goes live tomorrow, [day]. Thank you again for sharing [one specific thing]. I'll send the link and a couple of quotes you can share." (HUMAN ✅ before sending) |
 
 ## Brick 6 — Content / Communication Process
 | # | **Process step** | **Owner** | **Approval?** | **Channel** |
@@ -137,7 +137,7 @@ Unowned tasks: share on social; answer listener messages. Both are now assigned 
 |---|---|
 | **Workflow step** | Step 5: prepare interview questions |
 | **AI's job** | Draft |
-| **Brief** | GOAL: 10 interview questions for a Corner Table Talk guest, for local listeners. CONTEXT: the guest's public bio (pasted) and our three segments. LIMITS: open questions only; no facts not in the bio; no personal or financial questions. DONE LOOKS LIKE: 10 questions grouped under the three segment names. |
+| **Brief** | GOAL: 10 interview questions for a Shopfront Stories guest, for local listeners. CONTEXT: the guest's public bio (pasted) and our three segments. LIMITS: open questions only; no facts not in the bio; no personal or financial questions. DONE LOOKS LIKE: 10 questions grouped under the three segment names. |
 | **Reviewer** | Jordan: cuts, rewrites, and checks every name and fact |
 | **Never goes in** | Guest email or phone, unreleased audio, anything said off the record, agreements |
 | **Risk tier** | Medium (shapes a public episode; Jordan approves) |

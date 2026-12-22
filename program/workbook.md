@@ -23,7 +23,7 @@ Both paths learn the same method. Your examples and breakout discussions match y
 2. In each session you'll start your brick. Finish it before the next session, which usually takes 30–60 minutes.
 3. Keep all eight bricks in one place: a binder, a folder, or a notebook. That place is your **system home**.
 4. Each worksheet ends with a completion check. Tick the boxes honestly; your facilitator will check them too.
-5. The completed examples (*Corner Table Talk* and *Brick & Bloom Candle Co.*, both fictional) show what a finished brick looks like.
+5. The completed examples (*Shopfront Stories* and *Quiet Ember Candle Co.*, both fictional) show what a finished brick looks like.
 
 ## Privacy rule
 - Don't share real customer, guest, or listener contact details, payment information, or private agreements in class.

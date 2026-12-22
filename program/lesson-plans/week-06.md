@@ -19,13 +19,13 @@ Teaching points:
 - **Public claims are human-owned.** Results, testimonials, and use of other people's names or images need permission and approval.
 
 ## Podcast path (Path A)
-*Corner Table Talk* builds a **per-episode release kit**: title, short description, show notes with links, two pull quotes, one
+*Shopfront Stories* builds a **per-episode release kit**: title, short description, show notes with links, two pull quotes, one
 30-second audio or video clip, and where each goes (podcast host, the show's social account, the guest's share message). Release
 checklist: final audio approved → show notes approved → scheduled on the host → clip posted on release day → guest share message sent.
 The 4-week calendar follows the biweekly release dates.
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom* builds a **monthly communication rhythm** about the offer: one customer-story post (with written permission from the
+*Quiet Ember* builds a **monthly communication rhythm** about the offer: one customer-story post (with written permission from the
 customer), one behind-the-scenes pour video, one "booking now for [season]" reminder to past customers, and one update to referral
 partners. Checklist: idea → draft → photo → owner approval → post or send → note it in the tracker. The calendar fits two hours a week.
 

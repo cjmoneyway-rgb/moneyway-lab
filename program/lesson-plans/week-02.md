@@ -13,12 +13,12 @@ Each participant can list the recurring work their outcome depends on, how often
 goes out only when someone remembers. Unowned work is where systems break.
 
 ## Podcast path (Path A)
-*Corner Table Talk* lists: find and invite guests, schedule recordings, prepare questions, record, edit audio, write show notes, publish,
+*Shopfront Stories* lists: find and invite guests, schedule recordings, prepare questions, record, edit audio, write show notes, publish,
 share on social, thank guests, answer listener messages, check listening numbers. The host owns most of it, the volunteer editor
 owns editing, and "share on social" and "answer listener messages" are owned by nobody. Edit time: about 4 hours per episode.
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom* lists: answer inquiries, quote, take deposits, buy supplies, pour and cure candles, label, pack and deliver, invoice the
+*Quiet Ember* lists: answer inquiries, quote, take deposits, buy supplies, pour and cure candles, label, pack and deliver, invoice the
 balance, post on social, follow up after events, bookkeeping. The owner owns nearly everything; a part-time helper labels and packs.
 "Follow up after events" is owned by nobody, and bookkeeping is marked "simplify."
 
@@ -45,7 +45,7 @@ Who owns what, and what to stop doing. Responsibility is assigned to people, nev
 |---:|---|---|
 | 10 | Review & accountability | Pairs read their Week 1 cards to each other; two volunteers share outcomes |
 | 20 | Core methodology | Recurring vs. one-time work; frequency, owner, time; the chore-list example; finding unowned work; keep / simplify / stop |
-| 15 | Industry demonstrations | Path A: Corner Table Talk's map, revealing the unowned social posts (7). Path B: Brick & Bloom's map and the unowned follow-up (8) |
+| 15 | Industry demonstrations | Path A: Shopfront Stories's map, revealing the unowned social posts (7). Path B: Quiet Ember's map and the unowned follow-up (8) |
 | 25 | System-building exercise | Sticky-note mapping in path breakouts (15); transfer to the worksheet and mark keep / simplify / stop (10) |
 | 5 | Completion check & next assignment | Check against the worksheet; assign: finish the map, and choose the one workflow to build in Week 3 |
 

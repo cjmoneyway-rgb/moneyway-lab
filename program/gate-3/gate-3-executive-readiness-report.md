@@ -17,7 +17,7 @@
 | 7 | Revised Facilitator Pack | `facilitator-pack.pdf` | 66 → 57 pages + contents; consent policy added |
 | 8 | Session timing and workload report | [`session-timing-and-workload-report.md`](session-timing-and-workload-report.md) | Planned vs. estimate; actuals blank until dry run |
 | 9 | Learning outcome evaluation | [`learning-outcome-evaluation.md`](learning-outcome-evaluation.md) | Outcome map done; nothing measured yet |
-| 10 | Defect and remediation register | [`defect-and-remediation-register.md`](defect-and-remediation-register.md) | 21 defects: 12 fixed, 9 open |
+| 10 | Defect and remediation register | [`defect-and-remediation-register.md`](defect-and-remediation-register.md) | 21 defects: 14 fixed, 7 open |
 | 11 | Sonny/Marblism repository-routing proposal | Delivered separately as a file; **not committed** to PR #3 (Gate 2 decision §9) | Proposal only; nothing moved |
 | 12 | Gate 3 executive readiness report | this file | — |
 
@@ -53,7 +53,7 @@ Also: [`name-conflict-check.md`](name-conflict-check.md) (directive §12).
 ## 3. Risks before Gate 4
 | Risk | Level | Handling |
 |---|---|---|
-| "Corner Table Talk" is an existing podcast's name | High | Rename before any external distribution (D-11) |
+| Example names not yet checked in trademark databases | Low | Renamed to Shopfront Stories and Quiet Ember Candle Co. (D-11, D-12 fixed); formal search before external distribution (R8) |
 | Workload in Weeks 3 and 8 above guidance | Medium | Measure in the dry run (D-13) |
 | Evaluation instruments overlap | Medium | Independent reviewer to judge (D-14) |
 | No real-user accessibility evidence | Medium | Proposed test (D-20) |
@@ -65,7 +65,7 @@ Also: [`name-conflict-check.md`](name-conflict-check.md) (directive §12).
 - The enterprise authenticity lock in `brand/brand.md` on PR #3's branch is unchanged ("Never create a substitute AI likeness of CJ or any real person").
 
 ## 5. Decisions requested
-Approve the dry-run participants, roles, and format (R5); appoint the independent reviewer (R6); choose replacement example names (R8);
+Approve the dry-run participants, roles, and format (R5); appoint the independent reviewer (R6); run a trademark-database search on the new example names before external distribution (R8);
 confirm the identity and relationship practices (R2, R4); choose where the routing proposal is kept and which destination to approve (R10);
 choose a digital fill-in format (R13). Full list: [`../decision-register.md`](../decision-register.md).
 

@@ -1,10 +1,10 @@
 # Example System — Path B: Entrepreneurial Operations
-## *Brick & Bloom Candle Co.* (FICTIONAL)
+## *Quiet Ember Candle Co.* (FICTIONAL)
 
 **Build It Brick by Brick™ — The Business Systems Masterclass · Completed example system · DRAFT**
 
-> **Fictional teaching example.** *Brick & Bloom Candle Co.*, its owner, helper, customers, partners, and numbers are invented for
-> instruction. It is not a Moneyway enterprise property. No real customer data is used. A preliminary name check found a possible conflict; a replacement name is pending (internal draft only).
+> **Fictional teaching example.** *Quiet Ember Candle Co.*, its owner, helper, customers, partners, and numbers are invented for
+> instruction. It is not a Moneyway enterprise property. No real customer data is used. The name was chosen after a preliminary name check, not legal clearance.
 > Prices are deliberately left out: pricing is each participant's own business decision.
 
 **The business:** a one-person candle maker (Avery, fictional) with a part-time helper (Lee, fictional), taking custom orders for events
@@ -78,7 +78,7 @@ Unowned tasks: follow up after events. Now assigned to Avery.
 
 | Field | Answer |
 |---|---|
-| **Naming rule** | `BB-2026-03-14-lastname-quote-v2.pdf` (business · event date · customer · document · version) |
+| **Naming rule** | `QE-2026-03-14-lastname-quote-v2.pdf` (business · event date · customer · document · version) |
 
 | **Tool** | **What it's for** | **Already have?** | **Decision needed?** |
 |---|---|---|---|
@@ -109,7 +109,7 @@ Unowned tasks: follow up after events. Now assigned to Avery.
 
 | Field | Answer |
 |---|---|
-| **Message template** | "Hi [first name], I hope the [event] was wonderful. Thank you for choosing Brick & Bloom. If you have a minute, a short review would help other planners find us: [review link]." (HUMAN ✅ before sending) |
+| **Message template** | "Hi [first name], I hope the [event] was wonderful. Thank you for choosing Quiet Ember. If you have a minute, a short review would help other planners find us: [review link]." (HUMAN ✅ before sending) |
 
 ## Brick 6 — Content / Communication Process
 | # | **Process step** | **Owner** | **Approval?** | **Channel** |

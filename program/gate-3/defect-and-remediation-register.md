@@ -16,8 +16,8 @@ Source: VI = visual inspection · AT = accessibility test · RT = red team / sim
 | D-08 | No digital fill-in format for worksheets | AT | Medium | Choose fillable PDF, shared template, or Markdown before external pilot | Open |
 | D-09 | Answer cells sized for short answers only | AT / VI | Low | Add "use extra paper" note or larger cells after dry-run feedback | Open |
 | D-10 | Workbook/facilitator text still said "Gate 2 … for executive review" | VI | Low | Updated to internal-testing wording in PDF footers and workbook | **Fixed** |
-| D-11 | "Corner Table Talk" matches an existing interview podcast | NC | High (before distribution) | Replace name after CEO picks from proposed candidates | Open |
-| D-12 | "Brick & Bloom" matches a pending trademark application | NC | Medium (before distribution) | Replace name after CEO picks from proposed candidates | Open |
+| D-11 | "Corner Table Talk" matches an existing interview podcast | NC | High (before distribution) | Renamed to **Shopfront Stories** (CEO choice, 2026-12-22) in all program files and PDFs | **Fixed** |
+| D-12 | "Brick & Bloom" matches a pending trademark application | NC | Medium (before distribution) | Renamed to **Quiet Ember Candle Co.** (CEO choice, 2026-12-22) in all program files and PDFs | **Fixed** |
 | D-13 | Weeks 3 and 8 likely exceed 30–60 min workload guidance (estimate) | RT-04 | Medium | Measure in dry run; adjust guidance or move scorecard setup | Open |
 | D-14 | Three overlapping evaluation instruments | RT-05 | Medium | Independent reviewer to judge; option to drop the self-assessment | Open |
 | D-15 | Path B examples product-only; service businesses must translate | RT-06 | Medium | Add service-business hints | Open |
@@ -28,4 +28,4 @@ Source: VI = visual inspection · AT = accessibility test · RT = red team / sim
 | D-20 | No screen-reader or PDF/UA validation | AT | Medium | Proposed tests in accessibility report | Open |
 | D-21 | Validator skipped the contact-data scan on review records (found by planting a fake phone number) | Defect injection | Medium | Privacy scan now covers every program file; re-tested: caught | **Fixed** |
 
-**Totals:** 21 defects · 12 fixed · 9 open (1 High: D-11, before distribution).
+**Totals:** 21 defects · 14 fixed · 7 open (no High) (1 High: D-11, before distribution).

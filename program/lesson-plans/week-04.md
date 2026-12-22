@@ -20,13 +20,13 @@ Teaching points:
 - **Privacy levels:** Public (fine to share), Internal (you and your helpers), Sensitive (contact details, payments, agreements: limit access, never paste into AI tools).
 
 ## Podcast path (Path A)
-*Corner Table Talk*: an episode tracker sheet (status, dates, file links, show-notes link) is official for episodes. The guest list is
+*Shopfront Stories*: an episode tracker sheet (status, dates, file links, show-notes link) is official for episodes. The guest list is
 official for guest details (Sensitive). A single "show facts" note holds the official description, links, and release schedule (Public).
-Naming rule: `CTT-E012-lastname-final.mp3`. Tools already owned: free recording app, free audio editor, a podcast host account, a
+Naming rule: `SS-E012-lastname-final.mp3`. Tools already owned: free recording app, free audio editor, a podcast host account, a
 spreadsheet, email. Missing: nothing required. "Scheduling link" is noted as optional.
 
 ## Entrepreneur path (Path B)
-*Brick & Bloom*: a price-and-policy sheet is official for prices, deposits, and lead times; quotes come only from it. An order list is
+*Quiet Ember*: a price-and-policy sheet is official for prices, deposits, and lead times; quotes come only from it. An order list is
 official for orders (Sensitive). One folder per order holds quotes, label proofs, and invoices. A decision log records changes
 ("wax cost up → price-sheet update effective next quote; old quotes honored"). Tools already owned: a form tool, a spreadsheet, email,
 a payment app. Missing: nothing required.
