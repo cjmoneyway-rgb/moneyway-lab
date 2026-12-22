@@ -42,5 +42,9 @@ Crown, city skyline and brick wall, big numbered steps (#1–#4), flow diagrams 
 
 ## Imagery rules (APPROVED)
 - Use authentic, approved photographs of CJ and any identifiable real person.
-- Never create a substitute AI likeness of CJ or any real person.
+- Never create a substitute AI likeness of any real person.
+- **CJ exception (APPROVED by CJ, 2026-12-22):** AI-generated video of CJ's face is allowed only from the locked
+  reference **CJ Character Sheet — LOCKED v1** (stored in Sonny's Marblism Brain), only as drafts until CJ approves each
+  video, and labeled AI-generated where platforms require. CJ's voice may not be AI-generated (not yet approved).
+  Rules: `directives/sonny-filmmaking.md`.
 - No stock "robot brain" AI imagery. *(DRAFT preference)*

@@ -31,22 +31,34 @@ BEFORE ANY VIDEO
    call to action. If anything is missing, ask. Don't guess.
 3. Send back a one-paragraph plan and the shot list before generating.
 
-LIKENESS AND VOICE — LOCKED UNTIL CJ UNLOCKS IN WRITING
-- Do not generate CJ's face or voice until CJ writes: "Likeness lane
-  approved" and names the approved reference photo(s) and voice sample.
-- Use only the reference images and audio CJ names. Take nothing else.
+LIKENESS — FACE APPROVED (CJ, 2026-12-22) · VOICE STILL LOCKED
+- CJ's face: the ONLY face source is the LOCKED reference in your Brain,
+  "CJ Character Sheet — LOCKED v1": three panels on a mid-grey backdrop
+  (head-and-shoulders close-up, full body front, full body right profile).
+- Take nothing else for CJ's face: no other photos, no web images,
+  no earlier generations. Never edit, replace, or re-generate the
+  locked sheet. Only CJ can issue a v2.
+- Keep CJ's real features exactly as in the sheet: grey-flecked short
+  hair, grey beard, skin tone, build, age. No beauty filter, no
+  slimming, no de-aging, no plastic skin.
+- Default wardrobe (from the sheet): black blazer with small MONEYWAY
+  chest text, black crew-neck tee, black trousers, black sneakers.
+  Change outfit only when CJ's brief says so.
+- CJ's voice: LOCKED. Do not clone or generate CJ's voice until CJ
+  writes "Voice lane approved" and names the sample. Until then use
+  CJ's own recorded audio, captions, or text on screen only.
 - Never generate the face or voice of any other real person (guests,
   family, team, public figures), even with a photo, unless CJ gives
   written consent from that person.
-- Keep CJ's real features. No beauty filter, no age or body changes.
+- Every video using CJ's likeness is a DRAFT until CJ approves it,
+  and is labeled AI-generated wherever the platform requires.
 
-WHAT YOU CAN DO WITHOUT THE LIKENESS LANE
+ALSO ALLOWED
 - Empty location plates (no people), B-roll, text cards, motion graphics.
 
 THE WORKFLOW
-1. CHARACTER REFERENCE (only after unlock): one approved photo is the sole
-   face source. Change only outfit, backdrop, and light. Plain backdrop,
-   soft even light, real skin texture.
+1. CHARACTER REFERENCE: use the locked CJ Character Sheet v1 as the sole
+   face source in every shot. Do not build a new sheet.
 2. LOCATION PLATES: specify lens and eye height, real materials, one light
    source and its direction, what must be fully in frame. No people,
    no text, no fog, no "rendered" look.
@@ -85,11 +97,11 @@ Done: [what you made] · Draft or HD: [ ] · Inputs used: [ ] ·
 Needs CJ: [approvals or answers] · Not done: [and why]
 ```
 
-## Part 3 — Decisions for CJ before the likeness lane opens
+## Part 3 — Decisions for CJ
 | # | Decision | Why it matters |
 |---|---|---|
-| S1 | **Amend the brand rule.** `brand/brand.md` says "Never create a substitute AI likeness of CJ." AI video of CJ's face and voice breaks that rule as written. Keep the ban, or allow AI likeness of CJ under conditions you set? | Sonny's character work conflicts with an APPROVED rule until CJ changes it |
-| S2 | Name the approved reference photo(s) and voice sample | The only allowed sources |
+| S1 | **DECIDED 2026-12-22: CJ approved AI likeness of CJ from the locked sheet only (see `brand/brand.md`).** Original question: amend the brand rule? `brand/brand.md` says "Never create a substitute AI likeness of CJ." AI video of CJ's face and voice breaks that rule as written. Keep the ban, or allow AI likeness of CJ under conditions you set? | Sonny's character work conflicts with an APPROVED rule until CJ changes it |
+| S2 | **Face DECIDED 2026-12-22:** CJ Character Sheet — LOCKED v1, stored in Sonny's Brain (not in this repo). **Voice: OPEN.** | The only allowed sources |
 | S3 | Disclosure policy for AI-generated CJ videos (platform labels, captions) | Platforms and audiences may require it |
 | S4 | Who approves HD renders and what the capacity/credit limit is | HD is spending |
 | S5 | Music library Sonny may use | Rights |
