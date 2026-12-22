@@ -63,6 +63,8 @@ with two numbers and a first entry. Use [`../../templates/workflow-map.md`](../.
 ## Facilitator support
 - Do a live walk-through: a volunteer reads their steps aloud while the group asks "what starts this?" and "how do you know it's done?"
 - Narrow scope hard: one workflow, not the whole business.
+- **Solo or co-hosted podcasts:** the guest workflow doesn't apply. Use episode idea → outline → record → edit → release → share.
+- **Pre-launch participants:** they walk the workflow through with one realistic practice case (a friend as a mock guest or customer) and label it a test run.
 - Help with choosing numbers: they should be countable each week without extra work.
 
 ## Human-owned

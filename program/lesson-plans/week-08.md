@@ -44,6 +44,8 @@ Complete the **System Test Report** (what ran, where it got stuck, evidence, sco
 
 ## Facilitator support
 - Provide the presentation template (the Week 8 worksheet's "3-minute share" box).
+- During the build block, do the **functionality walkthrough** with each participant: they move one item through the workflow and show where it's recorded (rubric row 8).
+- **Pre-launch participants** run a labeled *test cycle* with one realistic practice case and report it as a test, not as live results.
 - Use the feedback protocol: one thing that's working, one question, one suggestion.
 - Score each system with the [evaluation rubric](../evaluation-rubric.md) and give written feedback.
 - Explain the optional support period neutrally. It extends the system; it isn't needed to complete it. Make no pricing or enrollment

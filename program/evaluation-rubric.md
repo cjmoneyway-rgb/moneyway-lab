@@ -18,8 +18,8 @@ system**. It isn't a grade, a certification, or a statement about business resul
 | 5 | Relationship & Follow-Up Tracker | Rows without next steps or dates | Stages match workflow, rules timed, templates HUMAN ✅ | Follow-ups happened on time, per the scorecard or tracker |
 | 6 | Content / Communication Process | No approval step or no calendar | Process with approval, calendar within capacity, one draft | Calendar held for at least 2 weeks |
 | 7 | AI Assist Card | AI on steps that don't exist, or no reviewer | Existing step, named reviewer, never-goes-in list, risk tier, test or paper walk-through | Assisted step used on real work with documented review |
-| 8 | System Test Report + Next-Step Plan | No bottleneck or no evidence | Ran end to end, bottleneck with evidence, scorecard compared, one change with owner and date | Change already started |
-| 9 | Scorecard | Fewer than 3 entries | Entries from Week 3 to Week 8 | Notes explain changes honestly |
+| 8 | System Test Report + Next-Step Plan | No bottleneck or no evidence | Ran end to end (pre-launch: a labeled test cycle) **and shown**: one item walked through with its dated tracker or scorecard entry; bottleneck with evidence, scorecard compared, one change with owner and date | Change already started |
+| 9 | Scorecard | Fewer than 3 entries | Entries from Week 3 to Week 8 (pre-launch: preparation numbers such as practice cycles completed) | Notes explain changes honestly |
 | 10 | Human authority | A protected decision has no HUMAN ✅ | All protected decisions are human-approved | The participant can explain why each checkpoint exists |
 
 ## Completion standard

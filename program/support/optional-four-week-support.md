@@ -22,5 +22,16 @@ Four weekly sessions, office-hours style. Participants bring their own system. N
   connections on participants' accounts.
 - Results are reported as observed, with no promised outcomes.
 
-## Open decisions (see the decision register)
-Whether to offer it; format (group or one-to-one); who facilitates; any price, capacity, or terms. None is decided here.
+## Status (Gate 2 Executive Decision, 2026-12-22)
+Retained as a **potential product extension**. It is **not a guaranteed program benefit**, and nothing may describe it as included.
+
+## Evaluation before any offer
+| Criterion | Evidence to collect (from the internal dry run, then any authorized pilot) |
+|---|---|
+| Participant demand | How many dry-run participants say they would use it, and for what |
+| Facilitator capacity | Facilitator hours a support session would need, from dry-run workload logs |
+| Operational workload | Scheduling, follow-up, and record-keeping effort per participant |
+| Educational contribution | Whether support topics extend the system, or reveal core gaps that belong in the core |
+| Financial sustainability | Assessed by the CFO; no figures are proposed here |
+
+Pricing, staffing, and commercial commitments require separate **CFO and CEO** approval.

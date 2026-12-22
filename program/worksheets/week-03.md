@@ -47,7 +47,8 @@ One repeatable workflow, from what starts it to a clear "done," with owners, one
 | **Week 3 entry** | Number 1: ____ Number 2: ____ |
 
 ## Path hints
-- **Path A:** guest intake → interview preparation → recording → release → follow-up is a good first workflow.
+- **Path A:** guest intake → interview preparation → recording → release → follow-up is a good first workflow for interview shows.
+  **Solo or co-hosted show?** Use episode idea → outline → record → edit → release → share instead.
 - **Path B:** inquiry → qualification → offer → delivery → follow-up is a good first workflow.
 
 ## Works on paper

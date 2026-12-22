@@ -27,7 +27,12 @@ small listener section (people who write in). Follow-up rules:
 - The day before release → send the guest a heads-up with the release date.
 - Within a few days after release → send a thank-you with the episode link and two share-ready quotes.
 - Every 3 months → a short "stay in touch" note to past guests.
-(These rules are generalized from common podcast practice, including practice the CEO shared, in de-identified form.)
+(Generalized practices authorized for instruction in the Gate 2 Executive Decision: notify guests before their episode is released; thank guests after
+their appearance; maintain professional relationship continuity; document who owns each follow-up. No real guest names, correspondence, contact
+information, or agreements are used.)
+
+**Solo or co-hosted shows:** track listeners who write in, collaborators (co-hosts, editors, other shows for cross-promotion), and anyone you've
+promised something to.
 
 ## Entrepreneur path (Path B)
 *Brick & Bloom* tracks **inquiry → quoted → deposit paid → in production → delivered → followed up → repeat or referral**, plus a section

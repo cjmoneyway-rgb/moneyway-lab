@@ -3,7 +3,7 @@
 
 **Eight Weeks. Eight Bricks. One Working System.**
 
-*Draft for executive review. Working title, subject to approval.*
+*Draft for internal testing. Proposed final identity, pending CEO confirmation.*
 
 ---
 

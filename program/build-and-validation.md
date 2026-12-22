@@ -47,19 +47,22 @@ Requires `pandoc` 3.x and Node.js with `playwright` and its Chromium. Output goe
 
 | PDF | Contents |
 |---|---|
-| `participant-workbook.pdf` | Workbook, Week 1–8 worksheets, scorecard, rubric |
-| `facilitator-pack.pdf` | Framework, facilitator guide, Week 1–8 lesson plans, AI governance, both example systems, support framework |
+| `participant-workbook.pdf` | Contents page, workbook, Week 1–8 worksheets, scorecard, rubric |
+| `facilitator-pack.pdf` | Contents page, framework, facilitator guide, Week 1–8 lesson plans, AI governance, consent and privacy policy, both example systems, support framework |
 
-Build details: internal `.md` links print as plain text; each document starts on a new page; PDFs are **tagged** (structure for screen readers)
-and include a bookmark outline; the footer marks every page "DRAFT for executive review, not for distribution." Styling uses DRAFT brand colors
+Build details (`scripts/build_pdfs.py`; `build_workbook_pdf.sh` is a wrapper): two passes, so the contents page shows real page numbers, verified
+after the second pass; internal `.md` links print as plain text; each document starts on a new page, with no other forced breaks; headings stay
+with the text after them; table header rows repeat across pages; PDFs are **tagged** (structure for screen readers) and include a bookmark
+outline; the footer marks every page "DRAFT for internal testing, not for distribution · Page N of M." Styling uses DRAFT brand colors
 and the Bebas Neue font file from `video/public/fonts/` (read only; `video/` isn't modified).
 
 ### Visual inspection
 Rasterize the pages (e.g., `pdftoppm -r 50 -png file.pdf out/p`) and look at every page for tables rendering as raw text, cut-off cells, empty
 pages, heading orphans, and unreadable contrast. Measured contrast of the print styles (WCAG ratio, AA needs 4.5:1): body 18.9, h1 7.2,
-h2 bar 20.5, h3 11.5, table header 7.2, blockquote 12.6, code 16.8, footer 7.0.
+h2 bar 20.5, h3 11.5, table header 7.2, blockquote 12.6, code 16.8, footer 7.0. Gate 3 accessibility results:
+[`gate-3/accessibility-test-report.md`](gate-3/accessibility-test-report.md).
 
 ## What these checks don't prove
 Document checks don't show that the program teaches well, that sessions fit 75 minutes in practice, that between-session work is reasonable,
 that the PDFs work with every screen reader, or that names and content are legally clear. **Passing checks doesn't make the program ready to
-sell or deliver.** A pilot dry run and executive review are required (decision register R1, R5, R9).
+sell or deliver.** An internal dry run, an independent review, and a Gate 4 CEO decision are required (decision register).

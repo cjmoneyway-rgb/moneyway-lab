@@ -20,7 +20,11 @@ PROGRAM = ROOT / "program"
 TEMPLATES = ROOT / "templates"
 ARCHIVE = ROOT / "masterclass" / "archive"
 SKIP_DIRS = {".git", "node_modules", "dist", "out"}
-REVIEW_DOCS = {"qa-report.md", "decision-register.md", "gate-2-review-report.md", "build-and-validation.md"}
+REVIEW_DOCS = {"qa-report.md", "decision-register.md", "gate-2-review-report.md", "build-and-validation.md",
+               # Gate 3 review records (not participant or facilitator material)
+               "dry-run-plan.md", "independent-curriculum-review.md", "red-team-findings.md", "accessibility-test-report.md",
+               "session-timing-and-workload-report.md", "learning-outcome-evaluation.md", "defect-and-remediation-register.md",
+               "gate-3-executive-readiness-report.md", "name-conflict-check.md"}
 
 failures: list[str] = []
 warnings: list[str] = []
@@ -254,10 +258,11 @@ def check_accessibility() -> None:
 
 
 # 11. No real personal data or internal records in student-facing material ----
+# Contact data is never exempt: applies to review records as well as teaching material.
 def check_privacy() -> None:
     email = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
     phone = re.compile(r"\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")
-    for f in program_docs() + md_files(TEMPLATES):
+    for f in md_files(PROGRAM) + md_files(TEMPLATES):  # every program file, review records included
         for i, line in enumerate(f.read_text().splitlines(), 1):
             if email.search(line) or phone.search(line):
                 failures.append(f"{rel(f)}:{i}: looks like contact data")
@@ -333,7 +338,11 @@ def check_tables() -> None:
 # 16. Required Gate 2 deliverables exist --------------------------------------
 DELIVERABLES = ["README.md", "workbook.md", "facilitator-guide.md", "ai-governance.md", "scorecard.md",
                 "evaluation-rubric.md", "support/optional-four-week-support.md", "build-and-validation.md",
-                "gate-2-review-report.md", "decision-register.md", *[str(e.relative_to(PROGRAM)) for e in EXAMPLES]]
+                "gate-2-review-report.md", "decision-register.md", *[str(e.relative_to(PROGRAM)) for e in EXAMPLES],
+                *[f"gate-3/{g}" for g in ("dry-run-plan.md", "consent-and-privacy-policy.md", "independent-curriculum-review.md",
+                  "red-team-findings.md", "accessibility-test-report.md", "session-timing-and-workload-report.md",
+                  "learning-outcome-evaluation.md", "defect-and-remediation-register.md", "name-conflict-check.md",
+                  "gate-3-executive-readiness-report.md")]]
 
 
 def check_deliverables() -> None:

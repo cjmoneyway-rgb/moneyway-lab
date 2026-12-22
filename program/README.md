@@ -1,8 +1,8 @@
 # Moneyway Lab™ presents: Build It Brick by Brick™ — The Business Systems Masterclass
 **Eight Weeks. Eight Bricks. One Working System.**
 
-**Master curriculum framework · Gate 2 DRAFT for executive review.**
-The name is a provisional working identity; final naming and public branding need CEO approval. Not approved for sale, publication,
+**Master curriculum framework · DRAFT for Gate 3 internal testing.**
+This is the proposed final identity, pending CEO confirmation; public branding needs CEO approval. Not approved for sale, publication,
 pricing, scheduling, enrollment, or distribution.
 
 ---
@@ -94,6 +94,7 @@ Expected between-session work: about 30–60 minutes to finish the brick (an est
 | 12. Optional four-week support framework | [`support/optional-four-week-support.md`](support/optional-four-week-support.md) |
 | 13. Validation and PDF build documentation | [`build-and-validation.md`](build-and-validation.md) |
 | 14. Gate 2 executive review report | [`gate-2-review-report.md`](gate-2-review-report.md) |
+| Gate 3: internal testing and governance (dry-run plan, consent policy, reviews, reports) | [`gate-3/`](gate-3/gate-3-executive-readiness-report.md) |
 | Open decisions | [`decision-register.md`](decision-register.md) |
 
 ## 7. What was reused from AI Operator 101
@@ -118,8 +119,9 @@ The Brick & Bloom Candle Co. example is also carried over. Its source attributio
 [`../masterclass/sources/claude-code-four-moves.md`](../masterclass/sources/claude-code-four-moves.md).
 
 ## 8. Optional support period
-A provisional four-week post-program support framework is in [`support/`](support/optional-four-week-support.md). It is separate
-from the core, and it adds no essential content. No pricing, staffing, capacity, or contractual terms are set.
+A provisional four-week post-program support framework is in [`support/`](support/optional-four-week-support.md). It is a potential
+product extension, separate from the core and not a guaranteed benefit, and it adds no essential content. No pricing, staffing, capacity, or
+contractual terms are set (these need CFO and CEO approval).
 
 ## 9. Source dependency: the original podcast curriculum
 The original eight-week podcast curriculum has **not** been located (searched 2026-12-21: this repository, the `moneyway-journal`
@@ -128,5 +130,5 @@ using the "Original-curriculum reconciliation" note at the end of each lesson pl
 
 ## 10. Fictional examples
 **Corner Table Talk** and **Brick & Bloom Candle Co.** are **fictional** teaching businesses. They are not Moneyway enterprise
-properties, and any resemblance to real businesses is unintended. No trademark search has been run. All names, numbers, and people
+properties, and any resemblance to real businesses is unintended. A preliminary name-conflict check (not legal clearance) found conflicts for both names; replacements are proposed in [`gate-3/name-conflict-check.md`](gate-3/name-conflict-check.md). All names, numbers, and people
 in examples are invented.

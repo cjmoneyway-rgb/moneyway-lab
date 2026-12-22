@@ -18,6 +18,7 @@ A good scorecard number:
 | A — alternatives | Episodes released on the planned date | Listener messages answered within 3 days |
 | B — Entrepreneurial Operations | Inquiries answered within 2 business days | Orders delivered on or before their date |
 | B — alternatives | Quotes followed up within 3 days | Customers asked for a review after delivery |
+| Not launched yet (either path) | Practice cycles completed | Steps that worked without changes in the practice cycle |
 
 ## Your scorecard
 | Field | Your answer |

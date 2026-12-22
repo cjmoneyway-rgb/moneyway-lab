@@ -39,6 +39,7 @@ A tracker for the people your work depends on, with a next step and a date on ev
 
 ## Path hints
 - **Path A:** guests (suggested → invited → booked → recorded → released → thanked → stay in touch), plus listeners who write in.
+  **Solo or co-hosted show?** Track listeners who write in, collaborators (co-hosts, editors, other shows), and anyone you've promised something to.
 - **Path B:** leads and customers (inquiry → quoted → deposit paid → in production → delivered → followed up → repeat or referral), plus referral partners.
 
 ## Works on paper

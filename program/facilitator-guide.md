@@ -1,5 +1,5 @@
 # Facilitator Guide
-**Build It Brick by Brick™ — The Business Systems Masterclass · Moneyway Lab™ · DRAFT for executive review**
+**Build It Brick by Brick™ — The Business Systems Masterclass · Moneyway Lab™ · DRAFT for internal testing**
 
 Program overview, session format, and facilitation practices. The minute-by-minute plan for each week is in [`lesson-plans/`](lesson-plans/).
 
@@ -48,7 +48,7 @@ By the end of Week 8, each participant has:
 - [ ] Read the whole program, both example systems, and the [AI governance framework](ai-governance.md).
 - [ ] Print worksheets, the scorecard, and the rubric (or share the PDF workbook).
 - [ ] Prepare sticky notes, markers, a timer, and a whiteboard or shared screen.
-- [ ] Confirm the recording and participant-consent policy (open decision; don't record until it's set).
+- [ ] Follow the [consent and privacy policy](gate-3/consent-and-privacy-policy.md): **no audio or video recording, and no automatic AI meeting transcription, by default.**
 - [ ] Confirm accessibility needs with participants (see §8).
 
 ## 6. Before each session
@@ -72,22 +72,22 @@ By the end of Week 8, each participant has:
 ## 9. Troubleshooting
 | Problem | Response |
 |---|---|
-| Participant hasn't started a show or business yet | They build the system for the first 90 days of what they intend to start, using a planned workflow and walking it through. |
+| Participant hasn't started a show or business yet | They build the system for the first 90 days of what they intend to start, walk the workflow through with a practice case, run a labeled test cycle in Week 8, and track preparation numbers. |
+| Solo or co-hosted podcast (no guests) | Use the solo workflow (idea → outline → record → edit → release → share) and track listeners and collaborators instead of guests. |
 | "My business is too different" | Return to the method line. Every business has a trigger, steps, a decision, and a done. |
 | Tool shopping or tool debates | "What do you already have?" New purchases go on the Tool List as decisions, not homework. |
 | Outcome stated as income | Redirect to process outcomes they control. The program makes no income claims. |
 | Someone wants AI to "just do it" | Week 7 framework: AI drafts; a person checks; nothing is automated without a real, confirmed connection. |
-| Missed a week | They complete that worksheet before the next session using the example system; bricks build on each other. |
+| Missed a week | They finish that worksheet before the next session, using the example system. |
 | No AI access | Use the paper alternative in Week 7. It meets the completion check. |
 
 ## 10. Assessment
-- Each week: the worksheet's completion check, confirmed by the facilitator during the build segment.
-- Week 8: the [evaluation rubric](evaluation-rubric.md). A complete basic system means every criterion is at least "Working."
+- Each week: the worksheet's completion check, confirmed by you during the build block.
+- Week 8: the [evaluation rubric](evaluation-rubric.md) (complete = every criterion at least "Working"), plus a **functionality walkthrough**: the participant moves one real or labeled practice item through the workflow while you watch. If it can't be shown working, rubric row 8 isn't "Working."
 - Feedback format: one thing that's working · one question · one suggestion.
 
 ## 11. Facilitator rules
-- Don't promise results, income, audience growth, or any outcome.
-- Don't present unapproved prices, dates, testimonials, or endorsements.
-- Keep protected decisions (spending, publishing, outreach, partnerships, sensitive data) with the participant.
+- Don't promise results, income, or growth; don't present unapproved prices, dates, testimonials, or endorsements.
+- Protected decisions (spending, publishing, outreach, partnerships, sensitive data) stay with the participant.
 - Present the optional support period neutrally. It isn't needed to complete the system.
 - Credit outside sources where the program uses them (see `masterclass/sources/`).

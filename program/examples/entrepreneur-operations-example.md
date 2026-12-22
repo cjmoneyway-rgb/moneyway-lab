@@ -4,7 +4,7 @@
 **Build It Brick by Brick™ — The Business Systems Masterclass · Completed example system · DRAFT**
 
 > **Fictional teaching example.** *Brick & Bloom Candle Co.*, its owner, helper, customers, partners, and numbers are invented for
-> instruction. It is not a Moneyway enterprise property. No real customer data is used, and no trademark search has been run.
+> instruction. It is not a Moneyway enterprise property. No real customer data is used. A preliminary name check found a possible conflict; a replacement name is pending (internal draft only).
 > Prices are deliberately left out: pricing is each participant's own business decision.
 
 **The business:** a one-person candle maker (Avery, fictional) with a part-time helper (Lee, fictional), taking custom orders for events

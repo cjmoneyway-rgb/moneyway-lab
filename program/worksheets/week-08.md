@@ -7,7 +7,7 @@ Name: ____________________  Path: ☐ A  ☐ B
 A report on how your system ran this week, where it got stuck, what your scorecard shows, and the one change you'll make next.
 
 ## Steps
-1. Run your system for a real cycle: one episode, or a week of orders and inquiries.
+1. Run your system for a real cycle: one episode, or a week of orders and inquiries. **Not launched yet?** Run a test cycle with one realistic practice case (a friend as a mock guest or customer) and label it "test run."
 2. Write what ran and where work waited or had to be redone.
 3. Name the bottleneck and the evidence.
 4. Copy your Week 3 scorecard entry and your latest entry.
@@ -51,6 +51,7 @@ All of it.
 - [ ] My scorecard compares Week 3 with my latest entry.
 - [ ] My next step has one change, an owner, a date, and a way to tell if it worked.
 - [ ] I reported what happened, not what I hoped would happen.
+- [ ] I showed my facilitator one item moving through my system, and where it's recorded.
 - [ ] I scored my system with the rubric.
 
 ## Adds to your system
